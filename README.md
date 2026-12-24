@@ -153,8 +153,10 @@ You can control global behavior via `.env`:
 
 ```env
 LADA_CACHE_ACTIVE=true
-LADA_CACHE_DEBUGBAR=true
+LADA_CACHE_ENABLE_DEBUGBAR=true
 ```
+
+To disable the Debugbar integration while keeping query caching enabled, set `LADA_CACHE_ENABLE_DEBUGBAR=false` and leave `LADA_CACHE_ACTIVE=true`. See [the package configuration](config/lada-cache.php) for the defaults.
 
 ### Bypassing the cache per query
 
